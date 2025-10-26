@@ -1,0 +1,15 @@
+# Big files
+*.keras
+*.h5
+*.pkl
+
+# Folders
+models/
+fusion_models/
+Data/train/
+Data/valid/
+Data/test/
+
+# Junk files
+__pycache__/
+.DS_Store

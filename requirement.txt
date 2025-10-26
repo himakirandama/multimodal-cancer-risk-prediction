@@ -1,0 +1,10 @@
+tensorflow==2.16.1
+tensorflow-metal
+scikit-learn
+pandas
+numpy
+joblib
+Pillow
+matplotlib
+seaborn
+xgboost
